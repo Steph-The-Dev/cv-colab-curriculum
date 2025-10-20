@@ -1,0 +1,8 @@
+torch
+torchvision
+matplotlib
+tqdm
+numpy
+opencv-python
+pytorch-grad-cam
+timm
