@@ -1,8 +1,14 @@
 torch
 torchvision
+timm
 matplotlib
 tqdm
 numpy
 opencv-python
+albumentations
+ultralytics
+segment-anything
 pytorch-grad-cam
-timm
+transformers
+ftfy
+regex
